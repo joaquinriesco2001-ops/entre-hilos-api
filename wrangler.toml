@@ -1,0 +1,17 @@
+name = "entre-hilos-api"
+main = "src/entry.py"
+compatibility_date = "2026-11-01"
+compatibility_flags = ["python_workers", "disable_python_external_sdk"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "entre-hilos-db"
+database_id = "30b4a3a0-26d7-49bc-884f-cb1291899787"
+
+[[ratelimits]]
+name = "LIMITADOR"
+namespace_id = "1001"
+
+  [ratelimits.simple]
+  limit = 30
+  period = 60
